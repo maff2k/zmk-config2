@@ -19,5 +19,5 @@
 #
 ---
 include:
-  - board: nrf52840dk_nrf52840
+  - board: xiao_ble//zmk
     shield: zmk_uno
